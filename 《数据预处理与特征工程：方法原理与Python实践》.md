@@ -2,7 +2,7 @@
 
 以下思维导图展示了本书主体内容：
 
-![image](https://github.com/liyan6750/liyan6750.github.io/assets/64764227/91ace9e5-ee24-43ef-bc49-eebe22b7660a)
+![image](https://github.com/liyan6750/liyan6750.github.io/assets/64764227/6f893c24-7468-4596-adff-3b162c5d223c)
 
 
 
